@@ -1,0 +1,25 @@
+# dataset - too large for github
+DL Assignment Dataset/
+
+# model weights
+*.pth
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# virtual environment
+venv/
+
+# downloaded mnist data
+data/
+
+# jupyter checkpoints if any
+.ipynb_checkpoints/
+
+# generated images - optional, can keep if you want them on github
+# *.png
+
+# torch cache
+.cache/
